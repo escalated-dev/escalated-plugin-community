@@ -1,6 +1,7 @@
 {
   "name": "@escalated-dev/plugin-community",
   "version": "0.1.0",
+  "license": "AGPL-3.0-only",
   "description": "Public community forums with categories, topics, voting, and ticket conversion — TypeScript SDK version",
   "main": "build/index.js",
   "types": "build/index.d.ts",

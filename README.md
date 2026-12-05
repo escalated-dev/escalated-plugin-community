@@ -62,4 +62,4 @@ This plugin adds a customer-facing forum to Escalated, with categories, topics, 
 
 ## License
 
-MIT. Copyright (c) 2026 Escalated.dev. See [LICENSE](LICENSE).
+AGPL-3.0. Copyright (c) 2026 Escalated.dev. See [LICENSE](LICENSE).
